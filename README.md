@@ -143,35 +143,3 @@ Your proposal should have the following sections, each of which answers a number
 Your code should be submitted as a single Jupyter notebook. The code should open your dataset, perform any analyses you use in your paper, and produce all visualizations. Your final submission should do all of these in a single run, so that I can see all your results from running your notebook once.
 
 > **Note to all:** You may use tools to help with your writing but do not use generated contents directly. Please cite any tools, web sources, papers, and textbooks you consult/use. You are responsible for the content of your writing, including its originality and correctness. Plagiarism is not allowed.
-
----
-
-## Sample Rubric
-
-### Project Proposal (20 points)
-
-Should be turned in on time and student should have discussed with me before submission.
-
-### Project Implementation (80 points)
-
-**Project Design — 25 pts**
-
-| Criteria | Points |
-| --- | --- |
-| Methods and analyses used are appropriate and answer the questions they are meant to answer | 15 |
-| Student shows understanding of the techniques and their applications | 10 |
-
-**Code — 35 pts**
-
-| Criteria | Points |
-| --- | --- |
-| Methods used are correctly implemented, and data is not mishandled in a way that invalidates the analysis | 25 |
-| Code is readable, well formatted, and reproducible | 10 |
-
-**Paper — 30 pts**
-
-| Criteria | Points |
-| --- | --- |
-| Answers all questions in the guidelines | 15 |
-| Visualizations accurately convey the points they are meant to | 10 |
-| Paper is well-written and easy to follow | 5 |
